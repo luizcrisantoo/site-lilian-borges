@@ -1,0 +1,33 @@
+/* Paleta do Instagram da Lilian Borges (vinho-ameixa, nude rosado, serifa clássica) */
+:root {
+  --brand: #7a3a5a;
+  --brand-strong: #6a2c4b;   /* botões: contraste AA com branco */
+  --brand-deep: #4f1f38;
+  --gold: #f0cfdc;           /* destaque em fundo escuro */
+  --accent: #c98ea9;
+  --wine: #3a1729;           /* títulos */
+  --wine-deep: #2a101d;
+
+  --bg-1: #fcf8f6;
+  --bg-2: #f6ece8;
+  --bg-3: #eedcd6;
+  --bg-4: #6a2c4b;
+  --bg-5: #5c2641;
+  --bg-6: #4f1f38;
+  --bg-7: #331425;
+
+  --text: #2e1d26;
+  --text-muted: #5e4853;
+  --text-on-dark: #fcf5f8;
+  --text-on-dark-muted: #ecdce4;
+  --line: #ecdfe0;
+
+  --font-title: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(58, 23, 41, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
